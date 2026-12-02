@@ -1,0 +1,11 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =9
+let g:netrw_dirhist_9='/run/media/vessel/Games/SDL3-3.4.20/docs'
+let g:netrw_dirhist_8='/home/vessel/CLionProjects/cpp-opengl-test/src'
+let g:netrw_dirhist_7='/home/vessel/CLionProjects/cpp-opengl-test'
+let g:netrw_dirhist_6='/home/vessel/CLionProjects/cpp-opengl-test/src'
+let g:netrw_dirhist_5='/home/vessel/CLionProjects/cpp-opengl-test'
+let g:netrw_dirhist_4='/home/vessel/CLionProjects/cpp-opengl-test/src'
+let g:netrw_dirhist_3='/home/vessel/CLionProjects/cpp-opengl-test/src/Utils'
+let g:netrw_dirhist_2='/home/vessel/CLionProjects/cpp-opengl-test/src'
+let g:netrw_dirhist_1='/home/vessel/CLionProjects/test/colors'
